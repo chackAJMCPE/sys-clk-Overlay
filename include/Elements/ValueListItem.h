@@ -22,9 +22,9 @@ public:
     virtual bool onClick(u64 keys) override
     {
         int newPos = m_curValue;
-        if (keys & KEY_A || keys & KEY_DRIGHT)
-            newPos++;
-        else if (keys & KEY_X || keys & KEY_LEFT)
+            if (keys & HidNpadButton_A || keys & HidNpadButton_Right)
+        newPos++;
+        else if (keys & HidNpadButton_X || keys & HidNpadButton_AnyLeft)
             newPos--;
 
         long int size = m_values.size();
